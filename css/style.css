@@ -1,0 +1,1777 @@
+body {
+    /* background: linear-gradient(135deg, #ffffff, #f9f9f9); */
+    /* background: linear-gradient(-45deg, #cec5db, #6b488b, #6d4394, #d43fbe); */
+    /* Gradiente inicial */
+         background: linear-gradient(-45deg, 
+            var(--cor-fundo-gradiente-1),
+            var(--cor-fundo-gradiente-2),
+            var(--cor-fundo-gradiente-3),
+            var(--cor-fundo-gradiente-4))!important;
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    /* animation: gradTech 15s ease-in-out infinite;
+    color: #ffffff;
+background-color: black;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); */
+    /* melhora o contraste */
+overflow-x: hidden;
+
+
+}
+
+:root {
+    --cor-fundo-gradiente-1: #0C2366;
+    --cor-fundo-gradiente-2: #0C2366;
+    --cor-fundo-gradiente-3: #0C2366;
+    --cor-fundo-gradiente-4: #0C2366;
+
+        /* background: linear-gradient(-45deg, #9a1aa0, #420b9b, #ffffff, #0000CD); */
+    --cor-texto-titulo: #000000;
+    --cor-fundo-caixa: #ffffff;
+    --cor-navbar: #c9c7c7;
+    --cor-fundo-gradiente-1-sobre: #0C2366;
+    --cor-fundo-gradiente-2-sobre: #0C2366;
+    --cor-fundo-gradiente-3-sobre: #0C2366;
+    --cor-fundo-gradiente-4-sobre: #0C2366;
+}
+
+body.dark-mode {
+   --cor-fundo-gradiente-1: #0C2366;
+    --cor-fundo-gradiente-2: #0C2366;
+    --cor-fundo-gradiente-3: #0C2366;
+    --cor-fundo-gradiente-4: #0C2366;
+    
+
+    --cor-texto-titulo: #ffffff;
+    --cor-fundo-caixa: #000000;
+    --cor-navbar: #000000;
+}
+
+.btn-animado,
+.btncontato,
+.btn-light,
+.btn-danger,
+.btn-outline-secondary,
+.btn-primary,
+.btn-warning,
+.btn-success {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    transition: color 0.4s ease, transform 0.2s;
+}
+
+.btn-animado::before,
+.btncontato::before,
+.btn-light::before,
+.btn-danger::before,
+.btn-outline-secondary::before,
+.btn-primary::before,
+.btn-warning::before,
+.btn-success::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #007BFF;
+    z-index: -1;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.btn-animado:hover::before,
+.btncontato:hover::before,
+.btn-light:hover::before,
+.btn-danger:hover::before,
+.btn-outline-secondary:hover::before,
+.btn-primary:hover::before,
+.btn-warning:hover::before,
+.btn-success:hover::before {
+    transform: scaleX(1);
+}
+
+.btn-animado:hover,
+.btncontato:hover,
+.btn-light:hover,
+.btn-danger:hover,
+.btn-outline-secondary:hover,
+.btn-primary:hover,
+.btn-warning:hover,
+.btn-success:hover {
+    color: white;
+}
+
+.btn-animado:active,
+.btncontato:active {
+    transform: scale(0.95);
+}
+
+
+.modal-backdrop {
+    position: relative;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+li,
+label,
+button {
+    color: var(--cor-texto-titulo) !important;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* Película escura mais sutil para ver o gradiente */
+    z-index: 2;
+}
+
+
+.banner {
+    /* background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1600x600') center/cover; */
+    height: 100vh;
+    /* animation: fadeIn 2s ease-in-out; */
+}
+
+.navbarr {
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+}
+
+.navbarr:hover {
+    opacity: 1;
+}
+
+.quiz-opcoes button {
+    margin: 5px;
+}
+
+.quiz-resposta {
+    min-height: 40px;
+    font-weight: 600;
+    font-style: italic;
+}
+
+#quiz-reiniciar {
+    align-self: center;
+    /* padding-top: 20px; */
+    margin-top: 20px;
+}
+
+.destaque {
+    background: linear-gradient(-45deg,
+            var(--cor-fundo-gradiente-1),
+            var(--cor-fundo-gradiente-2),
+            var(--cor-fundo-gradiente-3),
+            var(--cor-fundo-gradiente-4));
+            padding: 80px;
+
+   background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    /* animation: gradTech 15s ease-in-out infinite; */
+    /* Animação mais lenta e suave */
+    position: relative;
+    /* min-height: 80vh; */
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+    justify-content: center;
+    flex-direction: column;
+
+
+    .container {
+        margin-top: 3rem;
+        margin-bottom: 3rem;
+    }
+
+    .text-center {
+        text-align: center;
+    }
+
+    .mb-5 {
+        margin-bottom: 2rem;
+    }
+
+
+
+    .col {
+        padding: 0.5rem;
+        /* Adicionando um pequeno padding nas colunas para espaçamento */
+    }
+
+    /* Estilos para o card flip */
+    .flip-card {
+        background-color: transparent;
+        perspective: 1000px;
+        /* Necessário para o efeito 3D */
+        height: 400px;
+        /* Altura menor para os cards */
+    }
+
+    .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 170px;
+        text-align: center;
+        transition: transform 0.8s;
+        transform-style: preserve-3d;
+    }
+
+    .flip-card:hover .flip-card-inner {
+        transform: rotateY(180deg);
+    }
+
+    .flip-card-front,
+    .flip-card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        -webkit-backface-visibility: hidden;
+        -webkit-text-fill-color: var(--cor-texto-titulo);
+        /* Esconde a parte de trás quando não estiver visível */
+        backface-visibility: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-style: ridge;
+        border-radius: 20px;
+        background-color: transparent;
+        /* Cor de fundo padrão dos cards */
+        padding: 0.5rem;
+        /* Reduzindo ainda mais o padding interno */
+    }
+
+    .flip-card-back {
+        background-color: transparent;
+        color: black;
+        border-style: ridge;
+        transform: rotateY(180deg);
+    }
+
+    .tema {
+        background-color: var(--cor-fundo-caixa);
+        color: var(--cor-texto-titulo);
+        border: 1px solid;
+    }
+
+    /* Estilos para o conteúdo do card */
+    .card-icon {
+        font-size: 1.5rem;
+        /* Ícones menores */
+        color: #007bff;
+        /* Cor primária para os ícones */
+        margin-bottom: 0.25rem;
+        /* Espaçamento menor abaixo do ícone */
+    }
+
+    .card-title-small {
+        margin-top: 0;
+        margin-bottom: 0.1rem;
+        /* Espaçamento menor abaixo do título */
+        font-size: 0.9rem;
+        /* Título menor */
+        color: #343a40;
+    }
+
+    .card-text-small {
+        font-size: 1rem;
+        /* Texto menor */
+        color: #6c757d;
+        margin-bottom: 0;
+    }
+
+    /* Estilos de hover nos cards (antes do flip) */
+    .card-front {
+        transition: box-shadow 0.3s ease-in-out;
+    }
+
+    .flip-card:hover .card-front {
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+        /* Sombra menor no hover */
+    }
+
+    .bg-primary-button {
+        background: linear-gradient(-45deg, #082af0, #2804ac, #18067e, #1f01cc);
+        background-size: 400% 400%;
+        animation: gradTech 6s ease-in-out infinite;
+    }
+
+    .bg-success-button {
+        background: linear-gradient(-45deg, #dd1fa4, #5c015c, #ac0384, #8b0b97);
+        /* Variações do verde */
+        background-size: 400% 400%;
+        animation: gradTech 6s ease-in-out infinite;
+    }
+
+    .bg-dark-button {
+        background: linear-gradient(-45deg, #250707, #080000, #302f2f, #070707);
+
+        /* Variações do verde */
+        background-size: 400% 400%;
+        animation: gradTech 6s ease-in-out infinite;
+    }
+
+
+    .remover-ativo {
+        opacity: 0.7;
+        border: 2px dashed red;
+    }
+
+
+
+    .posicao-site {
+        /* Estilos para a posição inicial */
+        color: red;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+    }
+
+    .posicao-top {
+        /* Estilos para a posição final */
+        color: green;
+        font-weight: bold;
+        transform: translateY(-10px);
+        /* margin-bottom: px; */
+        padding-bottom: 10px;
+        /* Exemplo de movimento */
+    }
+
+    .dispositivos-container {
+        position: relative;
+        width: 100%;
+        height: 200px;
+        /* Ajuste a altura conforme necessário */
+    }
+
+    .dispositivos-container .dispositivo {
+        position: absolute;
+        transition: all 0.5s ease-in-out;
+    }
+
+    .desktop {
+        /* Estilos para desktop */
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .tablet {
+        /* Estilos para tablet */
+        top: 20px;
+        left: 50%;
+        width: 60%;
+        height: 80%;
+        transform: translateX(-50%);
+        opacity: 0;
+    }
+
+    .smartphone {
+        /* Estilos para smartphone */
+        top: 80px;
+        left: 80%;
+        width: 30%;
+        height: 50%;
+        transform: translateX(-50%);
+        opacity: 0;
+    }
+
+    /* Estilos para o container da jornada do usuário */
+    .user-journey-container {
+        /* padding: 10px; */
+        border-radius: 8px;
+        /* background-color: #f8f9fa; */
+        /* Um fundo claro para a jornada */
+        box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.1);
+        /* Adicionado para flexbox para alinhar os grupos lado a lado */
+        display: flex;
+        justify-content: space-around;
+        /* Distribui os grupos igualmente */
+        gap: 15px;
+        /* Espaço entre os grupos */
+        flex-wrap: wrap;
+        /* Permite que os grupos quebrem a linha em telas menores */
+    }
+
+    /* Estilos para o grupo de duas etapas */
+    .journey-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        flex: 1;
+        /* Permite que os grupos ocupem espaço igualmente */
+        min-width: 120px;
+        /* Largura mínima para evitar que fiquem muito estreitos */
+    }
+
+    /* Estilos para cada etapa da jornada */
+    .journey-stage {
+        width: 100%;
+        padding: 8px 10px;
+        border-radius: 5px;
+        background-color: #e9ecef;
+        transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+        cursor: default;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        /* Centraliza o conteúdo dentro da etapa */
+        justify-content: center;
+    }
+
+    .journey-stage:not(:last-child) {
+        margin-bottom: 8px;
+        /* Espaço entre as etapas */
+    }
+
+    /* Estilos para os ícones e texto da jornada */
+    .journey-icon {
+        color: #6c757d;
+        /* Cor padrão do ícone */
+        transition: color 0.3s ease;
+    }
+
+    .journey-text {
+        color: #495057;
+        /* Cor padrão do texto */
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+
+    /* Estilos para o caminho entre as etapas (linha pontilhada) */
+    .journey-path {
+        width: 2px;
+        height: 5px;
+        /* Altura da linha */
+        background-color: #ced4da;
+        margin: 0 auto;
+        /* Centraliza a linha */
+        position: relative;
+        overflow: hidden;
+        /* Para a animação da linha */
+    }
+
+    .journey-path::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 0%;
+        background-color: #007bff;
+        /* Cor da animação da linha */
+        transition: height 0.3s ease;
+    }
+
+    /* Estilos para o status de compatibilidade (check) */
+    .compatibility-status {
+        /* opacity: 0; */
+        transition: opacity 0.3s ease, transform 0.3s ease;
+        transform: scale(0.8);
+    }
+
+    /* Classe 'active' para as etapas da jornada (adicionada via JS) */
+    .journey-stage.active {
+        background-color: #007bff;
+        /* Cor de fundo quando ativo */
+        color: #ffffff;
+        /* Cor do texto quando ativo */
+        transform: translateY(-2px);
+        /* Pequeno efeito de elevação */
+    }
+
+    .journey-stage.active .journey-icon,
+    .journey-stage.active .journey-text {
+        color: #ffffff;
+        /* Cor do ícone e texto quando ativo */
+    }
+
+    .journey-stage.active .compatibility-status {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    /* Animação da linha quando a etapa anterior está ativa */
+    .journey-stage.active+.journey-path::before {
+        height: 100%;
+    }
+
+
+}
+
+.simulacao-site {
+    font-family: monospace;
+    color: var(--cor-texto);
+    min-height: 100px;
+}
+
+.etapa-site {
+    white-space: pre-line;
+    /* Importante para que \n seja convertido em quebra de linha */
+    text-align: left;
+    font-family: monospace;
+}
+
+.typing-text {
+    font-family: monospace;
+    white-space: pre-wrap;
+    text-align: left;
+    min-height: 100px;
+    position: relative;
+}
+
+.cursor {
+    display: inline-block;
+    background-color: currentColor;
+    width: 2px;
+    animation: blink 1s steps(2, start) infinite;
+    margin-left: 2px;
+    vertical-align: bottom;
+}
+
+@keyframes blink {
+
+    0%,
+    50% {
+        opacity: 1;
+    }
+
+    50.01%,
+    100% {
+        opacity: 0;
+    }
+}
+
+
+.card-body {
+    background-color: transparent!important;
+    min-height: 200px;
+
+}
+
+.timeline-section {
+    display: flex;
+    flex-direction: column;
+
+    & h2 {
+        margin-top: 20px;
+    }
+  background: linear-gradient(-45deg,
+            var(--cor-fundo-gradiente-1),
+            var(--cor-fundo-gradiente-2),
+            var(--cor-fundo-gradiente-3),
+            var(--cor-fundo-gradiente-4));
+
+
+    /* Gradiente inicial */
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    /* animation: gradTech 15s ease-in-out infinite; */
+    /* Animação mais lenta e suave */
+    position: relative;
+    /* min-height: 80vh; */
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+    justify-content: center;
+
+}
+
+.linha-do-tempo {
+
+
+
+    .timeline {
+        position: relative;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 20px 0;
+
+
+    }
+
+    /* Linha central da linha do tempo */
+    .timeline::after {
+        content: '';
+        position: absolute;
+        width: 2px;
+        background-color: var(--cor-texto-titulo);
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        margin-left: -1px;
+    }
+
+    .timeline-item {
+        padding: 10px 40px;
+        position: relative;
+        background-color: inherit;
+        width: 50%;
+    }
+
+    /* Itens à esquerda */
+    .timeline-item:nth-child(odd) {
+        left: 0;
+    }
+
+    /* Itens à direita */
+    .timeline-item:nth-child(even) {
+        left: 50%;
+    }
+
+    /* Ponto na linha do tempo */
+    .timeline-dot {
+        padding: 8px;
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        background-color: #007bff;
+        border-radius: 50%;
+        z-index: 1;
+        border: 2px solid #fff;
+        /* Borda branca para destacar */
+    }
+
+    /* Ponto para itens à esquerda */
+    .timeline-item:nth-child(odd) .timeline-dot {
+        right: 0px;
+        top: 30px;
+        background-color: var(--cor-texto-titulo);
+        transform: translateX(50%);
+    }
+
+    /* Ponto para itens à direita */
+    .timeline-item:nth-child(even) .timeline-dot {
+        left: 0px;
+        transform: translateX(-50%);
+        top: 30px;
+        background-color: var(--cor-texto-titulo);
+    }
+
+    .timeline-content {
+        padding: 20px 30px;
+        /* background-color: #ffffff; */
+        position: relative;
+        border-radius: 14px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease-in-out;
+        opacity: 0;
+        /* Oculta inicialmente para animação */
+        transform: translateY(20px);
+        border: 2px solid var(--cor-texto-titulo);
+        /* Desloca para baixo para animação */
+    }
+
+    /* Seta para itens à esquerda */
+    .timeline-item:nth-child(odd) .timeline-content::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 0;
+        border: 10px solid transparent;
+        border-left-color: var(--cor-texto-titulo);
+        right: -20px;
+        top: 20px;
+    }
+
+    /* Seta para itens à direita */
+    .timeline-item:nth-child(even) .timeline-content::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 0;
+        border: 10px solid transparent;
+        border-right-color: var(--cor-texto-titulo);
+        left: -20px;
+        top: 20px;
+    }
+
+    .timeline-content h3 {
+        font-weight: bold;
+        color: #343a40;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+    }
+
+    .timeline-icon {
+        font-size: 1.5rem;
+        margin-right: 10px;
+        color: #007bff;
+    }
+
+    /* Animação de entrada dos itens da linha do tempo */
+    .timeline-item.animate .timeline-content {
+        opacity: 1;
+        transform: translateY(0);
+        /* background-color: var(--cor-fundo-caixa); */
+    }
+
+    /* Responsividade para telas menores */
+    @media screen and (max-width: 768px) {
+        .timeline::after {
+            left: 31px;
+        }
+
+        .timeline-item {
+            width: 100%;
+            padding-left: 70px;
+            padding-right: 25px;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 0%;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-dot {
+            left: 21px;
+            transform: translateX(0);
+        }
+
+        .timeline-item:nth-child(even) .timeline-dot {
+            left: 21px;
+            transform: translateX(0);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content::after {
+            border-left-color: transparent;
+            border-right-color: #ffffff;
+            left: -20px;
+            right: auto;
+        }
+    }
+
+    p {
+        color: black;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+}
+
+.readicionar {
+    display: flex;
+    justify-content: center;
+}
+
+.bg-animado-azul {
+    /* Azul: Tom escuro com um brilho azul claro */
+    background: linear-gradient(-45deg, #000080, #1b2e66, #000080, #0000CD) !important;
+
+
+    /* Gradiente inicial */
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    animation: gradTech 15s ease-in-out infinite;
+    /* Animação mais lenta e suave */
+    position: relative;
+    /* min-height: 80vh; */
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+    justify-content: center;
+}
+
+
+
+.bg-animado-rosa {
+    /* Rosa: Tom escuro com um brilho rosa vibrante */
+    background: linear-gradient(-45deg, #280461, #2e1a41, #3a0769, #ff00d9);
+
+
+    /* Gradiente inicial */
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    animation: gradTech 15s ease-in-out infinite;
+    /* Animação mais lenta e suave */
+    position: relative;
+    min-height: 80vh;
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.bg-animado-preto {
+    /* Preto: Tom escuro com um brilho cinza sutil */
+    background: linear-gradient(-45deg, #000000, #333333, #000000, #1a1a1a);
+
+    /* Gradiente inicial */
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    animation: gradTech 15s ease-in-out infinite;
+    /* Animação mais lenta e suave */
+    position: relative;
+    min-height: 80vh;
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+    justify-content: center;
+}
+
+
+/* Adicione estilos semelhantes para as outras cores (amarelo, vermelho, cinza) */
+
+
+
+
+.bg-warning-button {
+    color: #212529 !important;
+    /* Cor escura para melhor contraste com o amarelo */
+}
+
+
+
+.bg-secondary-button {
+    color: white !important;
+}
+
+.identidade-card .flip-card-back button {
+    margin: 0.2rem;
+    /* Adiciona um pequeno espaçamento entre os botões */
+}
+
+@keyframes gradColor {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+@keyframes responsiveShrink {
+    0% {
+        width: 100%;
+        margin-left: 0px;
+        transform: rotateY(180deg);
+    }
+
+    100% {
+        width: 60%;
+        margin-left: 20%;
+        transform: rotateY(180deg);
+    }
+
+}
+
+.responsive-card:hover .flip-card-back {
+    animation: responsiveShrink 0.8s ease-in-out forwards;
+    margin: 0 auto;
+    /* Centraliza o card enquanto ele diminui */
+}
+
+
+
+
+@keyframes seopulse {
+
+    0%,
+    100% {
+        transform: scale(1) rotateY(180deg);
+    }
+
+    50% {
+        transform: scale(1.05) rotateY(180deg);
+    }
+}
+
+.seo-card:hover .flip-card-back {
+    animation: seopulse 1.5s ease-in-out forwards;
+
+}
+
+@keyframes rotateIn {
+    0% {
+        opacity: 0;
+        transform: rotateY(180deg) rotateZ(-10deg) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: rotateY(180deg) rotateZ(0deg) scale(1);
+    }
+}
+
+.identidade-card:hover .flip-card-back {
+    animation: rotateIn 2s ease forwards;
+    /* background: black; */
+}
+
+@keyframes unfold {
+    0% {
+        transform: rotateX(-90deg) rotateY(180deg);
+        opacity: 0;
+    }
+
+    100% {
+        transform: rotateX(0deg) rotateY(180deg);
+        opacity: 1;
+    }
+}
+
+.painel-card:hover .flip-card-back {
+    animation: unfold 1.5s ease-out forwards;
+    transform-origin: top;
+}
+
+.nav-link:hover {
+    color: #ff5757 !important;
+    transition: color 0.3s;
+}
+
+button.btn-danger {
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btncontato {
+
+    background-color: var(--cor-fundo-caixa);
+    color: var(--cor-texto-titulo);
+    text-transform: uppercase;
+    font-size: 1.1em;
+    border: 2px solid var(--cor-texto-titulo);
+    transition: 0.2s;
+}
+
+.btncontato:hover {
+    border: 2px solid var(--cor-texto-titulo);
+    background-color: var(--cor-texto-titulo);
+    color: var(--cor-fundo-caixa) !important;
+}
+
+
+
+footer {
+    background: linear-gradient(to right, #212529, #343a40);
+}
+
+.bg-animado-tech {
+    background: linear-gradient(-45deg,
+            var(--cor-fundo-gradiente-1),
+            var(--cor-fundo-gradiente-2),
+            var(--cor-fundo-gradiente-3),
+            var(--cor-fundo-gradiente-4));
+    /* filter: blur(1px); */
+    background-size: 400% 400%;
+    animation: gradTech 15s ease-in-out infinite;
+}
+
+
+
+
+@keyframes gradTech {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+
+.banner {
+    /* background: linear-gradient(-45deg, #280461, #751ec7, #3a0769, #ff00d9); */
+    /* Gradiente inicial */
+    /* background-size: 400% 400%; */
+    /* Tamanho maior para permitir a animação */
+    /* animation: gradTech 5s ease-in-out infinite; */
+    /* Animação mais lenta e suave */
+    position: relative;
+    min-height: 80vh;
+    z-index: 4;
+
+    background: url(../img/banner.png)no-repeat;
+    background-size: cover;
+    overflow: hidden;
+    background-position: right center;
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    align-items: center;
+    justify-content: center;
+}
+
+/* Keyframes para a animação do gradiente de fundo */
+
+
+.banner .container {
+    position: relative;
+    z-index: 3;
+}
+
+.banner {
+    div {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+
+        .contbanner {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+            align-items: start;
+            height: 100%;
+            margin-top: 10%;
+            margin-left: 2%;
+
+            & h2 {
+                font-size: 2.2em !important;
+                color: white !important;
+                text-transform: uppercase;
+            }
+
+            & h1 {
+                text-align: center;
+                align-items: center;
+                display: flex;
+                /* font-display: bold; */
+                font-size: 4em !important;
+                color: white !important;
+
+            }
+        }
+
+        .calltoact {
+            display: flex;
+            flex-direction: column;
+            width: 70%;
+            margin-left: 1%;
+            height: 100%;
+            /* margin-top: 10%; */
+            align-items: start;
+            justify-content: start;
+
+            & .container {
+                display: flex;
+                width: 100%;
+                align-items: start;
+                justify-content: start;
+
+                & h2 {
+                    color: white !important;
+
+                }
+
+                & p {
+                    color: white !important;
+                }
+            }
+        }
+    }
+}
+
+/* Estilos para o texto dinâmico */
+.dynamic-text {
+    display: inline-block;
+    /* Permite transições de opacidade e transformação */
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease-in-out;
+    min-width: 150px;
+    /* Garante que o espaço não mude muito ao trocar as palavras */
+}
+
+/* Classe para o texto visível */
+.dynamic-text.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Ícone pulando */
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.icon-bounce {
+    animation: bounce 2s infinite;
+    background: linear-gradient(135deg, #ffffff, #fffefa);
+    -webkit-background-clip: text;
+    color: transparent;
+    display: inline-block;
+    /* Garante que o background se aplique corretamente ao texto */
+}
+
+.icon-rotate {
+    animation: rotate 2s linear infinite;
+    background: linear-gradient(135deg, #ffffff, #fffefa);
+    -webkit-background-clip: text;
+    color: transparent;
+    display: inline-block;
+    /* Garante que o background se aplique corretamente ao texto */
+}
+
+/* Ícone girando */
+/* @keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(20deg);
+    }
+} */
+
+
+
+/* Ícone pulsando */
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.icon-pulse {
+    animation: pulse 2s ease-in-out infinite;
+    background: linear-gradient(135deg, #ffffff, #fffefa);
+    -webkit-background-clip: text;
+    color: transparent;
+    display: inline-block;
+    /* Garante que o background se aplique corretamente ao texto */
+}
+
+
+.icon-pulse>:hover {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.icon-bounce:hover {
+    animation: bounce 1s infinite;
+}
+
+.bandeja {
+    width: 100%;
+}
+
+/* Cor de fundo roxa vibrante (ajuste a cor conforme sua preferência) */
+.bg-purple {
+    background-color: #9c27b0;
+    /* Um roxo vibrante */
+}
+
+/* Estilos para a seção Sobre */
+#sobre {
+    margin-top: 100px;
+    padding-top: 80px;
+    /* Ajuste o espaçamento superior conforme necessário */
+    padding-bottom: 80px;
+   background: linear-gradient(-45deg,
+            var(--cor-fundo-gradiente-1-sobre),
+            var(--cor-fundo-gradiente-2-sobre),
+            var(--cor-fundo-gradiente-3-sobre),
+            var(--cor-fundo-gradiente-4-sobre));
+
+
+    /* Gradiente inicial */
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    /* animation: gradTech 15s ease-in-out infinite; */
+    /* Animação mais lenta e suave */
+    position: relative;
+    /* min-height: 80vh; */
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+    justify-content: center;
+    /* Ajuste o espaçamento inferior conforme necessário */
+}
+
+#sobre h2 {
+    font-size: 2.5rem;
+    /* Ajuste o tamanho da fonte do título */
+}
+
+#sobre p.lead {
+    font-size: 1.2rem;
+    /* Ajuste o tamanho da fonte do texto principal */
+    font-weight: 400;
+}
+
+#sobre .btn-light {
+    background-color: var(--cor-fundo-caixa);
+    /* Cor de fundo do botão */
+    color: var(--cor-texto-titulo);
+    /* Cor do texto do botão */
+    transition: all 0.3s ease-in-out;
+}
+
+#sobre .btn-light:hover {
+    background-color: #e9ecef;
+    /* Cor de fundo do botão no hover */
+    color: #333;
+    transform: translateY(-2px);
+    /* Pequeno efeito de elevação no hover */
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+#sobre .img-fluid {
+    max-width: 100%;
+    /* Garante que a imagem não ultrapasse a largura do contêiner */
+    height: auto;
+    /* Mantém a proporção da imagem */
+}
+
+.website-video video {
+    max-width: 100%;
+    height: auto;
+    background-color: transparent !important;
+    /* Define o fundo como transparente */
+}
+
+#sobre .rounded-circle {
+    border-radius: 50%;
+    /* Faz a imagem ficar redonda */
+}
+
+#sobre .shadow-lg {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+    /* Adiciona uma sombra mais pronunciada */
+}
+
+/* Para telas menores, centralizar o texto e a imagem */
+@media (max-width: 768px) {
+
+    #sobre .text-white,
+    #sobre .col-md-6 {
+        text-align: center;
+        margin-bottom: 2rem;
+        /* Adiciona espaço entre o texto e a imagem em telas menores */
+    }
+
+    #sobre .col-md-6:last-child {
+        margin-bottom: 0;
+        /* Remove a margem inferior da última coluna em telas menores */
+    }
+}
+
+.animation-container {
+    position: relative;
+    /* Para posicionar os elementos absolutamente dentro */
+    height: 200px;
+    /* Ajuste a altura conforme necessário para sua animação */
+}
+
+.animation-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    /* Espaço entre a bandeja, partículas e vídeo */
+    height: auto;
+    /* Ajusta a altura conforme o conteúdo */
+}
+
+.tray-container {
+    /* Estilos para a bandeja (ícone ou imagem) */
+}
+
+.falling-particles {
+    position: relative;
+    width: 100px;
+    /* Largura da área onde as partículas caem */
+    height: 60px;
+    /* Altura da área onde as partículas caem */
+    /* overflow: hidden; Se quiser limitar onde as partículas são visíveis */
+}
+
+/* Criando as partículas usando pseudo-elementos */
+.falling-particles::before,
+.falling-particles::after {
+    content: '';
+    position: absolute;
+    background-color: #ffc107;
+    /* Cor das partículas (amarelo) */
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    /* Faz as partículas redondas */
+    opacity: 0;
+    animation: sprinkle 1s ease-in-out infinite;
+}
+
+.falling-particles::before {
+    left: 70%;
+    animation-delay: 0s;
+}
+
+.falling-particles::after {
+    left: 100%;
+    animation-delay: 0.8s;
+    transform: scale(0.8);
+    /* Varia um pouco o tamanho */
+}
+
+@keyframes sprinkle {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px) scale(1);
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 1;
+        transform: translateY(20px) scale(0.9);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(30px) scale(0.7);
+    }
+}
+
+.website-video video {
+    max-width: 100%;
+    height: auto;
+}
+
+/*#region metodologia*/
+
+#metodologia {
+    /* background-color: #f8f9fa; */
+    padding: 120px 0px;
+    height: 500px;
+    position: relative;
+    
+  background: linear-gradient(-45deg,
+            var(--cor-fundo-gradiente-1),
+            var(--cor-fundo-gradiente-2),
+            var(--cor-fundo-gradiente-3),
+            var(--cor-fundo-gradiente-4));
+
+
+    /* Gradiente inicial */
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    /* animation: gradTech 15s ease-in-out infinite; */
+    /* Animação mais lenta e suave */
+    position: relative;
+    /* min-height: 80vh; */
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+    justify-content: center;
+    align-items: center;
+    /* margin-bottom: 20px; */
+    /* Para posicionar a linha central */
+    .carrossel {
+        overflow: hidden;
+        position: relative;
+        width: 100%;
+    }
+
+    .carrossel-track {
+        display: flex;
+        width: calc(200%);
+        /* Para duplicar os itens */
+        animation: deslizar 30s linear infinite;
+    }
+
+    .carrossel .card {
+        min-width: 300px;
+        max-width: 300px;
+        margin: 0 15px;
+        background: var(--cor-fundo-caixa);
+        color: var(--cor-texto-titulo);
+        border-radius: 30px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        flex: 0 0 auto;
+        transition: transform 0.3s;
+    }
+
+    .carrossel .card:hover {
+        transform: translateY(-5px);
+    }
+
+
+
+    h5 {
+        margin-bottom: 10px;
+        color: #007bff;
+    }
+
+    p {
+        color: #444;
+    }
+ 
+    & div {
+        &   h2 {
+        margin-bottom: 100px!important;
+    }
+    }
+}
+
+@keyframes deslizar {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-1650px);
+    }
+}
+
+#servicos {
+   background: linear-gradient(-45deg,
+            var(--cor-fundo-gradiente-1),
+            var(--cor-fundo-gradiente-2),
+            var(--cor-fundo-gradiente-3),
+            var(--cor-fundo-gradiente-4));
+
+
+    /* Gradiente inicial */
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    animation: gradTech 15s ease-in-out infinite;
+    /* Animação mais lenta e suave */
+    position: relative;
+    /* min-height: 80vh; */
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+    justify-content: center;
+}
+#contato {   background: linear-gradient(-45deg,
+            var(--cor-fundo-gradiente-1),
+            var(--cor-fundo-gradiente-2),
+            var(--cor-fundo-gradiente-3),
+            var(--cor-fundo-gradiente-4));
+
+
+    /* Gradiente inicial */
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    animation: gradTech 15s ease-in-out infinite;
+    /* Animação mais lenta e suave */
+    position: relative;
+    /* min-height: 80vh; */
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+}
+.card-service {
+    /* background-color: var(--cor-fundo-caixa); */
+}
+
+.metodologia-grid {
+    display: flex;
+    /* Usamos flexbox para alinhar os itens em linha */
+    flex-wrap: wrap;
+    /* Permite que os itens quebrem para a próxima linha em telas menores */
+    justify-content: center;
+    /* Centraliza os itens horizontalmente */
+    padding: 40px 0;
+    /* Adiciona espaço acima e abaixo da linha do tempo */
+}
+
+.metodologia-item {
+    width: 200px;
+    /* Largura de cada item da linha do tempo */
+    text-align: center;
+    padding: 20px;
+    border-radius: 5px;
+    position: relative;
+    /* Para posicionar os pseudo-elementos da linha e conteúdo */
+    margin: 40px 20px;
+    /* Espaçamento vertical e horizontal entre os itens */
+}
+
+/* Posicionamento alternado em telas maiores */
+@media (min-width: 769px) {
+    .metodologia-item:nth-child(odd) {
+        top: 0;
+    }
+
+    .metodologia-item:nth-child(even) {
+        bottom: 0;
+    }
+}
+
+.metodologia-item i {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.metodologia-item h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+/* Linha conectora */
+#metodologia::before {
+    content: '';
+    position: absolute;
+    top: 99%;
+    /* Centraliza a linha verticalmente */
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #020202;
+    z-index: 5;
+    /* Garante que a linha fique atrás dos itens */
+}
+
+/* Ponto na linha */
+.metodologia-item::before {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 10px;
+    height: 10px;
+    background-color: #ccc;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+/* Conector entre o ponto e o conteúdo */
+@media (min-width: 769px) {
+    .metodologia-item::after {
+        content: '';
+        position: absolute;
+        top: 0%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 2px;
+        height: 40px;
+        /* Altura do conector */
+        background-color: #ccc;
+        z-index: -1;
+    }
+
+    .metodologia-item:nth-child(odd)::after {
+        top: 110%;
+        transform: translate(-50%, 0%);
+    }
+
+    .metodologia-item:nth-child(even)::after {
+        bottom: 50%;
+        transform: translate(-50%, 0%);
+    }
+}
+
+/* Estilos responsivos para telas menores (empilha os itens) */
+@media (max-width: 768px) {
+    .metodologia-grid {
+        flex-direction: column;
+        /* Empilha os itens verticalmente */
+        align-items: center;
+        /* Centraliza os itens */
+    }
+
+    .metodologia-item {
+        width: 80%;
+        /* Largura maior em telas pequenas */
+        margin: 20px 0;
+        /* Espaçamento vertical */
+    }
+
+    #metodologia::before,
+    .metodologia-item::before,
+    .metodologia-item::after {
+        display: none;
+        /* Remove a linha e os conectores em telas pequenas */
+    }
+}
+
+.portfolio {
+  background: linear-gradient(-45deg,
+            var(--cor-fundo-gradiente-1),
+            var(--cor-fundo-gradiente-2),
+            var(--cor-fundo-gradiente-3),
+            var(--cor-fundo-gradiente-4));
+
+
+    /* Gradiente inicial */
+    background-size: 400% 400%;
+    /* Tamanho maior para permitir a animação */
+    /* animation: gradTech 15s ease-in-out infinite; */
+    /* Animação mais lenta e suave */
+    position: relative;
+    /* min-height: 80vh; */
+    z-index: 1;
+    /* overflow: hidden; */
+    /* Garante que o gradiente não vaze */
+    display: flex;
+    /* Garante que o conteúdo esteja centralizado verticalmente */
+    /* align-items: center; */
+    justify-content: center;
+    flex-direction: column;
+    padding: 80px;
+}
+.loader {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #001F3F, #007BFF);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease, visibility 0.5s;
+}
+
+.loader span {
+    font-size: 4rem;
+    color: #fff;
+    font-family: monospace;
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.6;
+    }
+}
+.page-transition {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #001F3F, #007BFF);
+    z-index: 9998;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.8s ease;
+    pointer-events: none;
+}
+[data-animar] {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease;
+}
+
+[data-animar].animado {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.portfolio-item {
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    background-color: transparent!important;
+    border: 1px solid white;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    height: 200px;
+    /* Ajuste a altura das miniaturas conforme necessário */
+    object-fit: cover;
+    /* Garante que a imagem cubra o espaço sem distorcer */
+}
+}
+
+
+/*#region contato*/
+
+.contato {
+    border: 2px solid white;
+    padding: 10px;
+}
+
+
+
+.card-icon-black {
+
+    font-size: 3rem;
+
+    background-color: var(--cor-texto-titulo);
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: var(--cor-texto-titulo);
+
+    margin-bottom: 1rem;
+
+    /* Adiciona espaço abaixo do ícone */
+
+}
+
+/*#endregion*/

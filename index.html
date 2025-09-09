@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tempera Web | Criação de Sites</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- CSS do Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- JS do Swiper -->
+
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-animado-tech">
+
+    <!-- HEADER -->
+     <div class="loader">
+    <span>&lt;/&gt;</span>
+</div>
+
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbarr">
+            <div class="container">
+                <a class="navbar-brand" href="#">Tempera Web</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfólio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="banner d-flex align-items-center text-center text-white">
+        <div>
+
+
+            <div class="contbanner">
+                <h1>Tempera Web</h1>
+                <h2>Desenvolvimento de Sites Personalizados</h2>
+                <h2>Soluções para todos os nichos</h2>
+
+            </div>
+            <div class="calltoact">
+                <div class="container">
+                    <h2 class="">Pintando sua presença digital com <span id="changing-slogan"
+                            class="dynamic-text">criatividade</span> e técnica</h1>
+                        <p class="lead">Desenvolvimento de sites que unem arte, funcionalidade e identidade.</p>
+                        <a href="#contato" class="btn btncontato mt-3">Solicite seu orçamento</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="py-5 .bg-animado-azul">
+
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-white">
+                    <h2 class="fw-bold mb-4">Sobre a Tempera Web</h2>
+                    <p class="lead mb-4">Atuamos há 6 anos atendendo empresas de todo o mundo com foco
+                        em desenvolvimento de sites, performance em aquisição de leads,
+                        campanhas de marketing digital e SEO.</p>
+                    <p>Nossa missão é fazer os sites mais inovadores.</p>
+                    <p>Nossa visão é ser reconhecida como a maior startup de criação de sites</p>
+                    <a href="#contato" class="btn btn-light btn-lg">Descubra Mais <i
+                            class="bi bi-arrow-down ms-2"></i></a>
+                </div>
+                <div class="col-md-6">
+                    <img src="./img/sobre.png" alt="Sobre nós" class="img-fluid rounded-circle shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class=" destaque">
+        <div data-animar class="text-center mb-5">
+            <h2 class="fw-bold">O que temperamos em cada projeto?</h2>
+            <p class="">Cada site é uma receita única, preparada com estratégia, design e tecnologia.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+            <div class="col removivel-card-container">
+                <div class="flip-card h-100 responsive-card" data-card-id="responsive">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front card-front card-service h-100 text-center p-3">
+                            <span class="icon-bounce"><i class="bi bi-phone-fill card-icon"></i></span>
+                            <h5 class="mt-3 card-title-small">Design Responsivo</h5>
+                        </div>
+                        <div
+                            class="flip-card-back card-back card-service  h-100 text-center p-3 d-flex flex-column justify-content-around">
+                            <p class="card-text-small">Seu site adaptado para qualquer dispositivo, sem perder o sabor
+                                visual.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col removivel-card-container">
+                <div class="flip-card h-100 seo-card" data-card-id="seo">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front card-front card-service h-100 text-center p-3">
+                            <i class="bi bi-bar-chart-line-fill fs-2 card-icon icon-pulse"></i>
+                            <h5 class="mt-3 card-title-small">SEO Essencial</h5>
+                        </div>
+                        <div
+                            class="flip-card-back card-back card-service h-100 text-center p-3 d-flex flex-column justify-content-around">
+                            <div class="resultado-busca">
+                                <p class="titulo-site">Seu Site</p>
+                                <p class="descricao-site">Preparamos o seu site para os motores de busca deixa-lo no
+                                    topo! </p>
+                                <p class="posicao-site">Posição: 20</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col removivel-card-container">
+                <div class="flip-card h-100 identidade-card" data-card-id="identidade">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front card-front card-service  h-100 text-center p-3">
+                            <i class="bi bi-paint-bucket fs-2 text-dark card-icon icon-pulse"></i>
+
+                            <h5 class="mt-3 card-title-small">Identidade Visual</h5>
+                        </div>
+                        <div
+                            class="flip-card-back card-back card-service  h-100 text-center p-3 d-flex flex-column justify-content-around">
+                            <p class="">Design personalizado que traduz a essência da sua marca.</p>
+                            <div class="">
+                                <button id="toggle-theme" class="tema">🌙 Alternar Tema</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="flip-card h-100 painel-card" data-card-id="painel">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front card-front card-service  h-100 text-center p-3">
+                            <i class="bi bi-gear-wide fs-2 text-danger card-icon icon-bounce"></i>
+                            <h5 class="mt-3 card-title-small">Gerenciamento Fácil</h5>
+                        </div>
+                        <div
+                            class="flip-card-back card-back card-service  h-100 text-center p-3 d-flex flex-column justify-content-around">
+                            <p class="card-text-small">Você no controle: edite seu site de forma simples com um painel
+                                intuitivo.</p>
+                            <button class="btn btn-sm btn-danger remover-card-individual">Remover Card</button>
+                            <button id="readicionar-cards" class="btn btn-sm btn-danger">Readicionar Cards</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col removivel-card-container">
+                <div class="flip-card h-100 compatibilidade-card" data-card-id="compatibilidade">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front card-front card-service h-100 text-center p-3">
+                            <i class="bi bi-window-desktop fs-2 text-danger card-icon icon-bounce"></i>
+                            <h5 class="mt-3 card-title-small">Compatibilidade Total</h5>
+                        </div>
+                        <div
+                            class="flip-card-back card-back card-service h-100 text-center p-3 d-flex flex-column justify-content-around">
+                            <div
+                                class="browsers-container d-flex flex-wrap justify-content-center align-items-center gap-3">
+                                <div class="browser-item text-center">
+                                    <i class="bi bi-browser-chrome fs-2 browser-icon text-primary"></i>
+                                    <p class="browser-name m-0">Chrome</p>
+                                    <i class="bi bi-check-circle-fill compatibility-status text-success fs-4"></i>
+                                </div>
+                                <div class="browser-item text-center">
+                                    <i class="bi bi-browser-firefox fs-2 browser-icon text-warning"></i>
+                                    <p class="browser-name m-0">Firefox</p>
+                                    <i class="bi bi-check-circle-fill compatibility-status text-success fs-4"></i>
+                                </div>
+                                <div class="browser-item text-center">
+                                    <i class="bi bi-browser-safari fs-2 browser-icon text-info"></i>
+                                    <p class="browser-name m-0">Safari</p>
+                                    <i class="bi bi-check-circle-fill compatibility-status text-success fs-4"></i>
+                                </div>
+                                <div class="browser-item text-center">
+                                    <i class="bi bi-browser-edge fs-2 browser-icon text-secondary"></i>
+                                    <p class="browser-name m-0">Edge</p>
+                                    <i class="bi bi-check-circle-fill compatibility-status text-success fs-4"></i>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col removivel-card-container">
+                <div class="flip-card h-100 experiencia-card" data-card-id="experiencia">
+                    <div class="flip-card-inner quiz-card">
+                        <div class="flip-card-front card-front card-service h-100 text-center p-3">
+                            <i class="bi bi-question-circle fs-2 text-info card-icon icon-pulse"></i>
+                            <h5 class="mt-3 card-title-small">Experiência Única</h5>
+                        </div>
+                        <div
+                            class="flip-card-back card-back card-service h-100  d-flex flex-column justify-content-around">
+                            <p class="quiz-pergunta">Qual seu nível de presença online?</p>
+                            <div class="quiz-opcoes">
+                                <button class="btn btn-sm btn-primary" data-resposta="iniciante">Iniciante</button>
+                                <button class="btn btn-sm btn-warning"
+                                    data-resposta="intermediario">Intermediário</button>
+                                <button class="btn btn-sm btn-success" data-resposta="avancado">Avançado</button>
+                            </div>
+                            <p class="quiz-resposta"></p>
+                            <button class="btn btn-sm btn-outline-secondary mt-auto d-none" id="quiz-reiniciar">Refazer
+                                Quiz</button>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+            <div class="col removivel-card-container">
+                <div class="flip-card h-100 blog-card" data-card-id="blog">
+                    <div class="flip-card-inner blog-card">
+                        <div class="flip-card-front card-front card-service h-100 text-center p-3">
+                            <i class="bi bi-journal-text fs-2 text-primary card-icon icon-pulse"></i>
+                            <h5 class="mt-3 card-title-small">Blog Integrado</h5>
+                        </div>
+                        <div
+                            class="flip-card-back card-back card-service h-100 text-center p-3 d-flex flex-column justify-content-around">
+                            <pre class="typing-text"><span id="typed-text"></span><span class="cursor">|</span></pre>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col removivel-card-container">
+                <div class="flip-card h-100 desempenho-card" data-card-id="desempenho">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front card-front card-service  h-100 text-center p-3">
+                            <i class="bi bi-lightning-fill fs-2 text-danger card-icon icon-bounce"></i>
+                            <h5 class="mt-3 card-title-small">Desempenho Otimizado</h5>
+                        </div>
+                        <div
+                            class="flip-card-back card-back card-service h-100 text-center p-3 d-flex flex-column justify-content-around">
+                            <p class="card-text-small">Sites rápidos, leves e bem temperados para resultados incríveis.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class=" timeline-section linha-do-tempo">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Nossa Jornada de Experiência do Usuário</h2>
+            <h3>Cada etapa é cuidadosamente planejada para o sucesso do seu projeto.</h3>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3><i class="bi bi-lightbulb timeline-icon"></i> Descoberta e Estratégia</h3>
+                    <p>Compreendemos seus objetivos, público-alvo e o mercado para definir a melhor rota.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3><i class="bi bi-brush timeline-icon"></i> Design e Prototipagem</h3>
+                    <p>Transformamos ideias em interfaces intuitivas e visualmente atraentes, com protótipos
+                        interativos.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3><i class="bi bi-code-slash timeline-icon"></i> Desenvolvimento e Implementação</h3>
+                    <p>Codificamos a solução com as melhores práticas, garantindo performance e escalabilidade.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3><i class="bi bi-check-circle timeline-icon"></i> Testes e Lançamento</h3>
+                    <Realizamos testes rigorosos e preparamos tudo para um lançamento suave e bem-sucedido.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3><i class="bi bi-graph-up timeline-icon"></i> Otimização Contínua</h3>
+                    <p>Monitoramos o desempenho e fazemos ajustes para garantir que seu site continue evoluindo e
+                        gerando resultados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PORTFÓLIO -->
+    <section class=" portfolio">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Portfólio</h2>
+            <p class="">Confira alguns dos projetos que já realizamos para nossos clientes.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-3 g-4 portfolio-grid">
+            <div class="col">
+                <div class="card portfolio-item" data-site-url="http://localhost/sistema-escola/public/"
+                    data-bs-toggle="modal" data-bs-target="#portfolioModal">
+                    <img src="img/projeto1.png" class="card-img-top" alt="Projeto Alpha">
+                    <div class="card-body">
+                        <h5 class="card-title">Projeto Alpha</h5>
+                        <p class="card-text">Landing page moderna para um consultor de marketing.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card portfolio-item" data-site-url="URL_DO_SEU_SITE_2" data-bs-toggle="modal"
+                    data-bs-target="#portfolioModal">
+                    <img src="img/projeto1.png" class="card-img-top" alt="Projeto Alpha">
+                    <div class="card-body">
+                        <h5 class="card-title">Loja Beta</h5>
+                        <p class="card-text">E-commerce responsivo com foco em conversão.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card portfolio-item" data-site-url="URL_DO_SEU_SITE_3" data-bs-toggle="modal"
+                    data-bs-target="#portfolioModal">
+                    <img src="img/projeto1.png" class="card-img-top" alt="Projeto Alpha">
+                    <div class="card-body">
+                        <h5 class="card-title">Portfólio Gama</h5>
+                        <p class="card-text">Site pessoal para designer com animações leves e elegante.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="portfolioModal" tabindex="-1" aria-labelledby="portfolioModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog modal-xl modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="portfolioModalLabel">Visualização do Site</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <iframe id="portfolioIframe" src="" style="width: 100%; height: 600px; border: 0;"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metodologia" class="py-5">
+        <div class="">
+            <h2 class="text-center mb-5">Metodologia</h2>
+            <div class="carrossel">
+                <div class="carrossel-track">
+                    <!-- Cards duplicados para looping -->
+                    <div class="card">
+                        <h5>Briefing</h5>
+                        <p>Imersão, benchmarking, objetivos.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Arquitetura</h5>
+                        <p>Sitemap, conteúdo e funcionalidades.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Design</h5>
+                        <p>Wireframe, UI, protótipo, layout.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Front-End</h5>
+                        <p>Codificação, responsividade, CMS.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Homologação</h5>
+                        <p>Testes, SEO, performance, validação.</p>
+                    </div>
+
+                    <!-- Duplicados para looping infinito -->
+                    <div class="card">
+                        <h5>Briefing</h5>
+                        <p>Imersão, benchmarking, objetivos.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Arquitetura</h5>
+                        <p>Sitemap, conteúdo e funcionalidades.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Design</h5>
+                        <p>Wireframe, UI, protótipo, layout.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Front-End</h5>
+                        <p>Codificação, responsividade, CMS.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Homologação</h5>
+                        <p>Testes, SEO, performance, validação.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Briefing</h5>
+                        <p>Imersão, benchmarking, objetivos.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Arquitetura</h5>
+                        <p>Sitemap, conteúdo e funcionalidades.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Design</h5>
+                        <p>Wireframe, UI, layout.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Front-End</h5>
+                        <p>Codificação, responsivo, CMS.</p>
+                    </div>
+                    <div class="card">
+                        <h5>Homologação</h5>
+                        <p>Testes, SEO, performance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Nossos Planos</h2>
+            <div class="row justify-content-center align-items-stretch">
+                <!-- Site Expresso -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="p-3 card-service border rounded h-100 text-center">
+                        <i class="bi bi-cash-coin card-icon-black "></i>
+                        <h5 class="mt-3 
+
+                        ">Pacote Inicial - A partir de R$599</h5>
+                        <p class="">+ Hospedagem e Suporte Mensal</p>
+                        <ul class="list-unstyled mt-3">
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Criação de site
+                                profissional
+                                com modelo de layout</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Site
+                                responsivo (desktop,
+                                tablet, celular)</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>One
+                                page ou Multipage</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Editor visual de
+                                arrasta e
+                                solta</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Google friendly</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Botões para gerar
+                                leads</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Formulários simples
+                            </li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Integração com redes
+                                sociais
+                            </li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Vídeos tutoriais para
+                                gestão
+                                do
+                                site</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Conformidade com a
+                                LGPD</li>
+                            <li class=""><i class="bi bi-plus-circle-fill text-info me-2"></i>Hospedagem Inclusa</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Suporte Mensal</li>
+                        </ul>
+                        <button class="btn btn-primary mt-3">Saiba Mais</button>
+                    </div>
+                </div>
+                <!-- Imagem Central -->
+
+
+                <div class="col-md-2 d-none d-lg-block text-center animation-container">
+                    <div class="tray-container">
+                        <img src="img/bandeja.png" class="icon-bounce bandeja" alt="Bandeja" class="img-fluid">
+                    </div>
+                    <div class="falling-particles">
+                    </div>
+                    <!-- <div class="website-video mt-3">
+                        <video src="url-do-seu-video.mp4" controls loop muted
+                            class="img-fluid rounded shadow-sm"></video>
+                    </div> -->
+                </div>
+                <!-- Site Sob Medida -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="p-3 card-service   border rounded h-100 text-center">
+                        <i class="bi bi-file-earmark-text-fill card-icon-black "></i>
+                        <h5 class="mt-3 ">Projeto Sob Medida</h5>
+                        <p class="">Pagamento Único</p>
+                        <ul class="list-unstyled mt-3">
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Criação de site
+                                profissional
+                                com layout sob medida</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Site
+                                Responsivo (desktop,
+                                tablet, celular)</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Todos os tipos de
+                                sites</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Integrações
+                                customizadas</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Otimização SEO para
+                                Google
+                            </li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Botões para gerar
+                                leads</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Formulários
+                                inteligentes</li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Integração com redes
+                                sociais
+                            </li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Treinamento para uso
+                                do site
+                            </li>
+                            <li class=""><i class="bi bi-check-circle-fill text-success me-2"></i>Conformidade com a
+                                LGPD</li>
+                        </ul>
+                        <button class="btn btn-warning mt-3 ">Solicitar Orçamento</button>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class=" py-5">
+        <h2 class="text-center mb-4">Entraremos em contato com você!</h2>
+        <form class="mx-auto contato" style="max-width: 600px;">
+            <div class="mb-3">
+                <label for="nome" class="form-label">Nome</label>
+                <input type="text" placeholder="Qual o seu nome?" class="form-control" id="nome" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">E-mail</label>
+                <input type="email" placeholder="Qual o seu Email?" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="telefone" class="form-label">Telefone</label>
+                <input type="tel" placeholder="Qual o seu número de telefone?" class="form-control" id="telefone"
+                    required>
+            </div>
+
+            <div class="mb-3">
+                <label for="mensagem" class="form-label">Mensagem</label>
+                <textarea class="form-control" placeholder="Breve descrição" id="mensagem" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-danger">Enviar</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2025 Tempera Web - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
